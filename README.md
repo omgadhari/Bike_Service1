@@ -32,15 +32,6 @@ Database users
 bike_app – used by the website (read/write)
 powerbi – read-only, used by Power BI
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-📈 Website Pages
-Home (/)
-Book a Service (/book)
-Booking Confirmation (/confirmation/<id>)
-Track My Bike (/track)
-Staff Login (/admin/login)
-Admin Bookings Dashboard (/admin)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 📊 Power BI Dashboard
